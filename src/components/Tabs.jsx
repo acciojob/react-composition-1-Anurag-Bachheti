@@ -17,7 +17,7 @@ function Tabs({ tabs }) {
       </div>
 
       <div>
-        {tabs[activeIndex].content}
+        <p>{tabs[activeIndex].content}</p>
       </div>
     </div>
   );
